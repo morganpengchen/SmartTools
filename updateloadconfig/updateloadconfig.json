@@ -1,0 +1,12 @@
+{
+  "source": "D:\\Online",
+  "target_n": "D:\\量化\\21bc37d7-31d2-11f1-9805-00fff11ba0ee",
+  "target_r": "D:\\量化\\5fac868b-31d2-11f1-9805-00fff11ba0ee",
+  "n_holding": "",
+  "r_holding": "",
+  "execution_folder": "",
+
+  "enable_sync": true,
+  "enable_clean_logs": false,
+  "enable_clean_exec": false
+}

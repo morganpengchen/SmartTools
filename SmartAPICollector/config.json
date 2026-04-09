@@ -1,0 +1,21 @@
+{
+  "token": "8ccde0fef0ab8c78cbd9fe791e57aeb3089fcd3e",
+  "account_id": "bbbc9334-dc08-11f0-b62e-52560acd7da0",
+  "credit_account_id": "8a4dd1c3-ee4f-4746-9c7f-a830d6c92642",
+  "symbol_master": true,
+  "credit": false,
+  "dragon_tiger": true,
+  "money_flow": false,
+  "history": true,
+  "history_symbols": ["SZSE.300395"],
+  "history_frequencies": ["tick", "60s"],
+  "history_start": "20260327 09:00:00",
+  "history_end": "20260327 16:00:00",
+  "market_db": true,
+  "market_db_path": "D:\\QuantData\\market_data.duckdb",
+  "market_db_symbols": ["SZSE.300395"],
+  "market_db_frequencies": ["tick", "60s"],
+  "market_db_tick_lookback_days": 60,
+  "market_db_bar_lookback_months": 6,
+  "_comment": "token: 掘金量化API token；各模块默认关闭，按需开启；money_flow 依赖 dragon_tiger 结果"
+}
